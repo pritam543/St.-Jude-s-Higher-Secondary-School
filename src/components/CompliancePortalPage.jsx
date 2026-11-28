@@ -29,7 +29,7 @@ export default function CompliancePortalPage({
   const [tcResult, setTcResult] = useState(null);
   const [tcRecords, setTcRecords] = useState(sampleTCs);
 
-  React.useEffect(() => {
+  useEffect(() => {
     fetchTcRecordsFromSheet(sampleTCs).then((records) => {
       if (records && records.length) setTcRecords(records);
     });

@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { submitToGoogleSheet, fetchTcRecordsFromSheet } from "../services/googleSheets";
 ﻿import React, { useState, useMemo } from "react";
 import { Scroll3DPanel, Scroll3DHeading } from "./MotionPrimitives";
@@ -53,7 +54,7 @@ export default function PortalAndFooter({ admissionOpen, onCloseAdmission }) {
   const [tcRecords, setTcRecords] = useState(sampleTCs);
   const [tcSearching, setTcSearching] = useState(false);
 
-  React.useEffect(() => {
+  useEffect(() => {
     fetchTcRecordsFromSheet(sampleTCs).then((records) => {
       if (records && records.length) setTcRecords(records);
     });

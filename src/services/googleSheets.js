@@ -1,5 +1,5 @@
 ﻿// Central Google Sheets 3-Tab Bridge (Admission_Inquiry, Contact_Inquiry, TC_Verification)
-const SHEET_API_URL = import.meta.env.VITE_GOOGLE_SHEET_API_URL || "";
+const SHEET_API_URL = import.meta.env.VITE_GOOGLE_SHEET_API_URL || "https://script.google.com/macros/s/AKfycbxiQEJBKFdrxpSTlIsUXtyYoTix50f5BmejyzvPYI0T-YFccY3nGm8USUhm6tav8oCVEg/exec";
 
 export async function submitToGoogleSheet(payload) {
   if (!SHEET_API_URL) {
