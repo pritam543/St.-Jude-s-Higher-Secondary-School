@@ -6,6 +6,7 @@ import Hero from "./components/Hero";
 import AboutSection from "./components/AboutSection";
 import CampusSections from "./components/CampusSections";
 import PortalAndFooter from "./components/PortalAndFooter";
+import SchoolChatbot from "./components/SchoolChatbot";
 import ShowcasePage from "./components/ShowcasePage";
 import CompliancePortalPage from "./components/CompliancePortalPage";
 import { ScrollProgressBar, SchoolScrollBackdrop } from "./components/MotionPrimitives";
@@ -156,6 +157,10 @@ export default function App() {
             </main>
           </>
         )}
+        <SchoolChatbot
+          onOpenAdmission={() => setAdmissionOpen(true)}
+          onNavigate={navigateToHash}
+        />
       </div>
     </MotionConfig>
   );
